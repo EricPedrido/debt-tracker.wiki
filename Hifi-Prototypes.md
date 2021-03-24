@@ -1,1 +1,0 @@
-Screenshots and files of high fidelity UI designs
